@@ -6,9 +6,8 @@
 
 
 ## 1. The Problem: The Biopsy Bottleneck
-When an oncologist takes a tumor biopsy, laboratories only receive a tiny sample of live cancer cells—often enough to physically test just a handful of drugs before the sample runs out. **CytoSim-Lite** tackles this bottleneck computationally by learning from cancer cell-line gene expression and drug chemical structures to rank thousands of candidate drug–cell pairs *in silico*, allowing real labs to focus scarce physical tissue on the top candidates.
+When an oncologist takes a tumor biopsy, laboratories only receive a tiny sample of live cancer cells often enough to physically test just a handful of drugs before the sample runs out. **CytoSim-Lite** tackles this bottleneck computationally by learning from cancer cell-line gene expression and drug chemical structures to rank thousands of candidate drug–cell pairs *in silico*, allowing real labs to focus scarce physical tissue on the top candidates.
 
----
 
 ## 2. How It Works (Architecture)
 CytoSim-Lite uses a **multimodal dual-branch architecture** that processes biological and chemical data separately before fusing them to predict drug efficacy:
